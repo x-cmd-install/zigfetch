@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/utox39/zigfetch/releases/442102731",
-  "assets_url": "https://api.github.com/repos/utox39/zigfetch/releases/442102731/assets",
-  "upload_url": "https://uploads.github.com/repos/utox39/zigfetch/releases/442102731/assets{?name,label}",
-  "html_url": "https://github.com/utox39/zigfetch/releases/tag/v0.32.0",
-  "id": 442102731,
+  "url": "https://api.github.com/repos/utox39/zigfetch/releases/476654353",
+  "assets_url": "https://api.github.com/repos/utox39/zigfetch/releases/476654353/assets",
+  "upload_url": "https://uploads.github.com/repos/utox39/zigfetch/releases/476654353/assets{?name,label}",
+  "html_url": "https://github.com/utox39/zigfetch/releases/tag/v0.32.1",
+  "id": 476654353,
   "author": {
     "login": "utox39",
     "id": 99440446,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOOB5Njc4aWfPL",
-  "tag_name": "v0.32.0",
+  "node_id": "RE_kwDOOB5Njc4caSsR",
+  "tag_name": "v0.32.1",
   "target_commitish": "main",
-  "name": "zigfetch v0.32.0",
+  "name": "zigfetch v0.32.1",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-11-11T19:01:57Z",
-  "updated_at": "2026-11-11T19:07:46Z",
-  "published_at": "2026-11-11T19:07:46Z",
+  "created_at": "2026-12-10T12:35:39Z",
+  "updated_at": "2026-12-10T12:42:55Z",
+  "published_at": "2026-12-10T12:42:55Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/utox39/zigfetch/releases/assets/736633098",
-      "id": 736633098,
-      "node_id": "RA_kwDOOB5Njc4r6CEK",
+      "url": "https://api.github.com/repos/utox39/zigfetch/releases/assets/860343466",
+      "id": 860343466,
+      "node_id": "RA_kwDOOB5Njc4zR8yq",
       "name": "zigfetch-aarch64-darwin.zip",
       "label": null,
       "uploader": {
@@ -65,17 +65,17 @@
       },
       "content_type": "application/zip",
       "state": "uploaded",
-      "size": 313321,
-      "digest": "sha256:28bae49a0036f33df4e29acacb3837479425bfc82f8425ebfa102cc39ba12c86",
-      "download_count": 8,
-      "created_at": "2026-11-11T19:07:20Z",
-      "updated_at": "2026-11-11T19:07:21Z",
-      "browser_download_url": "https://github.com/utox39/zigfetch/releases/download/v0.32.0/zigfetch-aarch64-darwin.zip"
+      "size": 313240,
+      "digest": "sha256:19445938a3688c6985551196af995d364c4d114ea1f813e6e36b20199a328bce",
+      "download_count": 1,
+      "created_at": "2026-12-10T12:42:13Z",
+      "updated_at": "2026-12-10T12:42:14Z",
+      "browser_download_url": "https://github.com/utox39/zigfetch/releases/download/v0.32.1/zigfetch-aarch64-darwin.zip"
     },
     {
-      "url": "https://api.github.com/repos/utox39/zigfetch/releases/assets/736633063",
-      "id": 736633063,
-      "node_id": "RA_kwDOOB5Njc4r6CDn",
+      "url": "https://api.github.com/repos/utox39/zigfetch/releases/assets/860343406",
+      "id": 860343406,
+      "node_id": "RA_kwDOOB5Njc4zR8xu",
       "name": "zigfetch-x86_64-darwin.zip",
       "label": null,
       "uploader": {
@@ -101,17 +101,17 @@
       },
       "content_type": "application/zip",
       "state": "uploaded",
-      "size": 313319,
-      "digest": "sha256:eaafff900f5dfc616299155dfadc49af89e8cbf2f0d319bafe9c9fa314679ff9",
-      "download_count": 8,
-      "created_at": "2026-11-11T19:07:19Z",
-      "updated_at": "2026-11-11T19:07:20Z",
-      "browser_download_url": "https://github.com/utox39/zigfetch/releases/download/v0.32.0/zigfetch-x86_64-darwin.zip"
+      "size": 313244,
+      "digest": "sha256:dd2b0f6759cc1ef73d37b7d5e3cf301273947b1d8b98e9124294dd18edbd507f",
+      "download_count": 1,
+      "created_at": "2026-12-10T12:42:12Z",
+      "updated_at": "2026-12-10T12:42:13Z",
+      "browser_download_url": "https://github.com/utox39/zigfetch/releases/download/v0.32.1/zigfetch-x86_64-darwin.zip"
     },
     {
-      "url": "https://api.github.com/repos/utox39/zigfetch/releases/assets/736632968",
-      "id": 736632968,
-      "node_id": "RA_kwDOOB5Njc4r6CCI",
+      "url": "https://api.github.com/repos/utox39/zigfetch/releases/assets/860343287",
+      "id": 860343287,
+      "node_id": "RA_kwDOOB5Njc4zR8v3",
       "name": "zigfetch-x86_64-linux.zip",
       "label": null,
       "uploader": {
@@ -137,15 +137,15 @@
       },
       "content_type": "application/zip",
       "state": "uploaded",
-      "size": 1495668,
-      "digest": "sha256:a6c008a2cbde197efaf512317e2c43170eae45b134f6fc10044630448ec8c9ea",
-      "download_count": 58,
-      "created_at": "2026-11-11T19:07:18Z",
-      "updated_at": "2026-11-11T19:07:19Z",
-      "browser_download_url": "https://github.com/utox39/zigfetch/releases/download/v0.32.0/zigfetch-x86_64-linux.zip"
+      "size": 1495186,
+      "digest": "sha256:47f43bf1bfc89dcc39726d7ddeca8e4d3c6a9d542bd5f937f89b6b4b53543f0d",
+      "download_count": 1,
+      "created_at": "2026-12-10T12:42:10Z",
+      "updated_at": "2026-12-10T12:42:12Z",
+      "browser_download_url": "https://github.com/utox39/zigfetch/releases/download/v0.32.1/zigfetch-x86_64-linux.zip"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/utox39/zigfetch/tarball/v0.32.0",
-  "zipball_url": "https://api.github.com/repos/utox39/zigfetch/zipball/v0.32.0",
-  "body": "# Feat\r\n- formatters: add the formatters for desktop environment info (4e5e1a7)\r\n- config: add the 'de' module for the desktop env (1eed1d1)\r\n- linux-system: add desktop environment detection (8ddb4f8)\r\n\r\n # Refactor\r\n- use '@backingInt' instead of '@intFromEnum' (34b8275)\r\n\r\n# Style\r\n- display: suppress lsp warning (4a6be0a)"
+  "tarball_url": "https://api.github.com/repos/utox39/zigfetch/tarball/v0.32.1",
+  "zipball_url": "https://api.github.com/repos/utox39/zigfetch/zipball/v0.32.1",
+  "body": "# Perf\r\n- utils: remove an unnecessary allocation (e518560)\r\n"
 }
