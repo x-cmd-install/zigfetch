@@ -18,7 +18,7 @@ x install zigfetch
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Zig | 2,337 | 267 | 625 | 25 |
+| Zig | 2,337 | 267 | 624 | 25 |
 | Json | 69 | 0 | 0 | 1 |
 | Nix | 27 | 0 | 6 | 2 |
 | CHeader | 23 | 8 | 0 | 2 |
@@ -31,8 +31,8 @@ x install zigfetch
 
 ## 发布
 
-- **最新版本**: `v0.32.0` (2026-11-11)
-- **最近提交**: 2026-11-11
+- **最新版本**: `v0.32.1` (2026-12-10)
+- **最近提交**: 2026-12-10
 - **Release 含资产**: 3 个
 
 ## 流行度
@@ -41,26 +41,26 @@ x install zigfetch
 
 ## 累计统计
 
-- **发布数**: 35 · **已合并 PR**: 37 · **开放 PR**: 0 · **已关闭 issue**: 7 · **开放 issue**: 0 · **提交数**: 433
+- **发布数**: 36 · **已合并 PR**: 37 · **开放 PR**: 0 · **已关闭 issue**: 7 · **开放 issue**: 0 · **提交数**: 435
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 1 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-10 | 2 | 2 | 0 | 1 | 0 | 14 |
-| 90d | 2026-09-10 | 2 | 2 | 0 | 1 | 0 | 19 |
-| last180d | 2026-06-12 | 6 | 6 | 0 | 2 | 0 | 37 |
-| 360d | 2025-12-14 | 10 | 10 | 0 | 5 | 0 | 90 |
-| last720d | 2024-12-19 | 35 | 37 | 0 | 7 | 0 | 433 |
+| 30d | 2026-11-10 | 2 | 1 | 0 | 0 | 0 | 2 |
+| last60d | 2026-10-11 | 3 | 2 | 0 | 1 | 0 | 16 |
+| 90d | 2026-09-11 | 3 | 2 | 0 | 1 | 0 | 21 |
+| last180d | 2026-06-13 | 7 | 6 | 0 | 2 | 0 | 39 |
+| 360d | 2025-12-15 | 11 | 9 | 0 | 5 | 0 | 92 |
+| last720d | 2024-12-20 | 36 | 37 | 0 | 7 | 0 | 435 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [zigfetch-aarch64-darwin.zip](https://github.com/utox39/zigfetch/releases/download/v0.32.0/zigfetch-aarch64-darwin.zip) | 306.0 KiB | `native/darwin/arm64` |
-| [zigfetch-x86_64-darwin.zip](https://github.com/utox39/zigfetch/releases/download/v0.32.0/zigfetch-x86_64-darwin.zip) | 306.0 KiB | `native/darwin/x64` |
-| [zigfetch-x86_64-linux.zip](https://github.com/utox39/zigfetch/releases/download/v0.32.0/zigfetch-x86_64-linux.zip) | 1.4 MiB | `native/linux/x64` |
+| [zigfetch-aarch64-darwin.zip](https://github.com/utox39/zigfetch/releases/download/v0.32.1/zigfetch-aarch64-darwin.zip) | 305.9 KiB | `native/darwin/arm64` |
+| [zigfetch-x86_64-darwin.zip](https://github.com/utox39/zigfetch/releases/download/v0.32.1/zigfetch-x86_64-darwin.zip) | 305.9 KiB | `native/darwin/x64` |
+| [zigfetch-x86_64-linux.zip](https://github.com/utox39/zigfetch/releases/download/v0.32.1/zigfetch-x86_64-linux.zip) | 1.4 MiB | `native/linux/x64` |
 
 ## 改进这些数据
 
@@ -71,4 +71,4 @@ zigfetch 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T12:02:55Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T14:44:38Z._
