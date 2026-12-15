@@ -31,36 +31,44 @@ Total: **2,456** lines of code across **34** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.32.1` (2026-12-10)
-- **Last commit**: 2026-12-10
+- **Latest**: `v0.32.2` (2026-12-15)
+- **Last commit**: 2026-12-15
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 54 · **Forks**: 3 · **Open issues**: 7 · **Contributors**: 3
+- **Stars**: 55 · **Forks**: 4 · **Open issues**: 8 · **Contributors**: 4
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 37 · **Open PRs**: 0 · **Closed issues**: 7 · **Open issues**: 0 · **Commits**: 435
+- **Releases**: 37 · **Merged PRs**: 38 · **Open PRs**: 0 · **Closed issues**: 8 · **Open issues**: 0 · **Commits**: 438
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 0 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-15 | 3 | 2 | 0 | 1 | 0 | 9 |
-| 90d | 2026-09-15 | 3 | 2 | 0 | 1 | 0 | 19 |
-| last180d | 2026-06-17 | 7 | 6 | 0 | 2 | 0 | 39 |
-| 360d | 2025-12-19 | 10 | 9 | 0 | 5 | 0 | 90 |
-| last720d | 2024-12-24 | 36 | 37 | 0 | 7 | 0 | 435 |
+| 30d | 2026-11-15 | 2 | 1 | 0 | 1 | 0 | 4 |
+| last60d | 2026-10-16 | 4 | 3 | 0 | 2 | 0 | 11 |
+| 90d | 2026-09-16 | 4 | 3 | 0 | 2 | 0 | 21 |
+| last180d | 2026-06-18 | 8 | 7 | 0 | 3 | 0 | 41 |
+| 360d | 2025-12-20 | 11 | 10 | 0 | 6 | 0 | 92 |
+| last720d | 2024-12-25 | 37 | 38 | 0 | 8 | 0 | 438 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [zigfetch-aarch64-darwin.zip](https://github.com/utox39/zigfetch/releases/download/v0.32.1/zigfetch-aarch64-darwin.zip) | 305.9 KiB | `native/darwin/arm64` |
-| [zigfetch-x86_64-darwin.zip](https://github.com/utox39/zigfetch/releases/download/v0.32.1/zigfetch-x86_64-darwin.zip) | 305.9 KiB | `native/darwin/x64` |
-| [zigfetch-x86_64-linux.zip](https://github.com/utox39/zigfetch/releases/download/v0.32.1/zigfetch-x86_64-linux.zip) | 1.4 MiB | `native/linux/x64` |
+| [zigfetch-aarch64-darwin.zip](https://github.com/utox39/zigfetch/releases/download/v0.32.2/zigfetch-aarch64-darwin.zip) | 305.9 KiB | `native/darwin/arm64` |
+| [zigfetch-x86_64-darwin.zip](https://github.com/utox39/zigfetch/releases/download/v0.32.2/zigfetch-x86_64-darwin.zip) | 305.9 KiB | `native/darwin/x64` |
+| [zigfetch-x86_64-linux.zip](https://github.com/utox39/zigfetch/releases/download/v0.32.2/zigfetch-x86_64-linux.zip) | 1.4 MiB | `native/linux/x64` |
+
+## Distribution status
+
+Reported by **6** distros on [repology.org](https://repology.org/project/zigfetch). **2** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `0.32.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -71,4 +79,4 @@ Install metadata for zigfetch lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:37:33Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:44:23Z._
