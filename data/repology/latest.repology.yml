@@ -2,8 +2,8 @@
   srcname: zigfetch
   binname: zigfetch
   visiblename: zigfetch
-  version: 0.32.0
-  origversion: 0.32.0-1
+  version: 0.32.1
+  origversion: 0.32.1-1
   status: newest
   summary: Minimal neofetch/fastfetch-like system information tool written in Zig
   maintainers:
@@ -14,8 +14,8 @@
   srcname: zigfetch-bin
   binname: zigfetch-bin
   visiblename: zigfetch-bin
-  version: 0.32.0
-  origversion: 0.32.0-3
+  version: 0.32.1
+  origversion: 0.32.1-1
   status: newest
   summary: Zigfetch is a minimal neofetch/fastfetch like system information tool.
   maintainers:
@@ -44,10 +44,21 @@
     - heisfer@refract.dev
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: zigfetch
   visiblename: zigfetch
   version: 0.30.0
+  origversion: null
+  status: outdated
+  summary: Minimal neofetch/fastfetch like system information tool
+  maintainers:
+    - heisfer@refract.dev
+  licenses:
+    - MIT
+- repo: nix_unstable
+  srcname: zigfetch
+  visiblename: zigfetch
+  version: 0.32.0
   origversion: null
   status: outdated
   summary: Minimal neofetch/fastfetch like system information tool
