@@ -47,12 +47,12 @@ Total: **2,456** lines of code across **34** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 2 | 1 | 0 | 1 | 0 | 4 |
-| last60d | 2026-10-22 | 3 | 2 | 0 | 2 | 0 | 11 |
-| 90d | 2026-09-22 | 4 | 3 | 0 | 2 | 0 | 21 |
-| last180d | 2026-06-24 | 8 | 7 | 0 | 3 | 0 | 38 |
-| 360d | 2025-12-26 | 11 | 10 | 0 | 6 | 0 | 92 |
-| last720d | 2024-12-31 | 37 | 38 | 0 | 8 | 0 | 438 |
+| 30d | 2026-11-22 | 2 | 1 | 0 | 1 | 0 | 4 |
+| last60d | 2026-10-23 | 3 | 2 | 0 | 2 | 0 | 11 |
+| 90d | 2026-09-23 | 4 | 3 | 0 | 2 | 0 | 21 |
+| last180d | 2026-06-25 | 8 | 7 | 0 | 3 | 0 | 38 |
+| 360d | 2025-12-27 | 11 | 10 | 0 | 6 | 0 | 92 |
+| last720d | 2025-01-01 | 37 | 38 | 0 | 8 | 0 | 438 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for zigfetch lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:00:05Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:59:52Z._
