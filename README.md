@@ -47,12 +47,12 @@ Total: **2,456** lines of code across **34** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 1 | 0 | 1 | 0 | 4 |
-| last60d | 2026-11-01 | 3 | 2 | 0 | 2 | 0 | 11 |
-| 90d | 2026-10-02 | 4 | 3 | 0 | 2 | 0 | 21 |
-| last180d | 2026-07-04 | 7 | 6 | 0 | 2 | 0 | 38 |
-| 360d | 2026-01-05 | 11 | 10 | 0 | 6 | 0 | 92 |
-| last720d | 2025-01-10 | 37 | 38 | 0 | 8 | 0 | 438 |
+| 30d | 2026-12-02 | 2 | 1 | 0 | 1 | 0 | 4 |
+| last60d | 2026-11-02 | 3 | 2 | 0 | 2 | 0 | 11 |
+| 90d | 2026-10-03 | 4 | 3 | 0 | 2 | 0 | 21 |
+| last180d | 2026-07-05 | 7 | 6 | 0 | 2 | 0 | 38 |
+| 360d | 2026-01-06 | 11 | 10 | 0 | 6 | 0 | 92 |
+| last720d | 2025-01-11 | 37 | 38 | 0 | 8 | 0 | 438 |
 
 ## Release assets
 
@@ -61,14 +61,6 @@ Total: **2,456** lines of code across **34** files in the top 5 languages.
 | [zigfetch-aarch64-darwin.zip](https://github.com/utox39/zigfetch/releases/download/v0.32.2/zigfetch-aarch64-darwin.zip) | 305.9 KiB | `native/darwin/arm64` |
 | [zigfetch-x86_64-darwin.zip](https://github.com/utox39/zigfetch/releases/download/v0.32.2/zigfetch-x86_64-darwin.zip) | 305.9 KiB | `native/darwin/x64` |
 | [zigfetch-x86_64-linux.zip](https://github.com/utox39/zigfetch/releases/download/v0.32.2/zigfetch-x86_64-linux.zip) | 1.4 MiB | `native/linux/x64` |
-
-## Distribution status
-
-Reported by **8** distros on [repology.org](https://repology.org/project/zigfetch). **4** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.32.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -79,4 +71,4 @@ Install metadata for zigfetch lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:55:33Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:19:22Z._
